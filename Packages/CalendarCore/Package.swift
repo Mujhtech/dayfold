@@ -10,7 +10,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.0"),
-        .package(url: "https://github.com/openid/AppAuth-iOS.git", exact: "3.0.0"),
+        .package(url: "https://github.com/openid/AppAuth-iOS.git", exact: "3.1.0"),
         .package(url: "https://github.com/sindresorhus/KeyboardShortcuts.git", exact: "3.1.0")
     ],
     targets: [
